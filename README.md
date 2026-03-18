@@ -11,18 +11,18 @@ This app checks winning prize bond numbers from Bangladesh government PDFs that 
 
 ## Run Locally
 
-**Navigate to the application folder:**
-Ensure you are in the `prize_bond_code` directory in your terminal.
+1. **Navigate to the application folder:**
+   Ensure you are in the `prize_bond_code` directory in your terminal.
 
-**Install the required dependencies:**
-Run the following command in your terminal:
+2. **Install the required dependencies:**
+   Run the following command in your terminal:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-**Run the Application:**
-Start the Streamlit web server:
+3. **Run the Application:**
+   Start the Streamlit web server:
 
 ```bash
 streamlit run app.py
