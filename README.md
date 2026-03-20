@@ -27,3 +27,10 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
+
+3. **App after deploymen**
+   Click the web server link:
+
+```bash
+https://bangladesh-prize-bond-checker-tcis8cauzcpv2azg5qpzvf.streamlit.app/
+```
