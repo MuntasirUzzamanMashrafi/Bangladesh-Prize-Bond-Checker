@@ -28,7 +28,7 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-3. **App after deploymen**
+4. **App after deploymen:**
    Click the web server link:
 
 ```bash
